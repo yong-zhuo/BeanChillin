@@ -92,7 +92,7 @@
     "jest-environment-jsdom": "^29.7.0",
     "jest-fetch-mock": "^3.0.3",
     "msw": "^2.3.1",
-    "next": "^14.2.4",
+    "next": "^14.2.33",
     "node-mocks-http": "^1.15.0",
     "postcss": "^8",
     "prettier": "^3.2.5",
